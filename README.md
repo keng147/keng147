@@ -14,6 +14,7 @@
 - [ru-counterparty-rekvizity-audit](https://github.com/keng147/agent-skills/tree/master/ru-counterparty-rekvizity-audit): проверка контрольных сумм ИНН, ОГРН, БИК, р/с и к/с
 
 **Маркетплейсы, реклама, закупки**
+- [china-batch-landed-cost](https://github.com/keng147/agent-skills/tree/master/china-batch-landed-cost): расчёт партионной себестоимости из Китая (курс на дату оплаты, комиссия перевода, карго, таможня, брак) -> свежий `sku_cogs.csv`
 - [wb-ozon-unit-profit](https://github.com/keng147/agent-skills/tree/master/wb-ozon-unit-profit): чистая прибыль по отчётам реализации WB и Ozon (с контролем неполного COGS)
 - [wb-ozon-sku-rescue](https://github.com/keng147/agent-skills/tree/master/wb-ozon-sku-rescue): симулятор спасения убыточных SKU WB/Ozon (цена безубыточности, порог выкупа, потолок ДРР)
 - [yandex-direct-waste-audit](https://github.com/keng147/agent-skills/tree/master/yandex-direct-waste-audit): поиск неэффективного расхода, проверка UTM и минус-слова в Директе
