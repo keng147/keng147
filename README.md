@@ -14,7 +14,8 @@
 - [ru-counterparty-rekvizity-audit](https://github.com/keng147/agent-skills/tree/master/ru-counterparty-rekvizity-audit): проверка контрольных сумм ИНН, ОГРН, БИК, р/с и к/с
 
 **Маркетплейсы, реклама, закупки**
-- [wb-ozon-unit-profit](https://github.com/keng147/agent-skills/tree/master/wb-ozon-unit-profit): чистая прибыль по отчётам реализации WB и Ozon
+- [wb-ozon-unit-profit](https://github.com/keng147/agent-skills/tree/master/wb-ozon-unit-profit): чистая прибыль по отчётам реализации WB и Ozon (с контролем неполного COGS)
+- [wb-ozon-sku-rescue](https://github.com/keng147/agent-skills/tree/master/wb-ozon-sku-rescue): симулятор спасения убыточных SKU WB/Ozon (цена безубыточности, порог выкупа, потолок ДРР)
 - [yandex-direct-waste-audit](https://github.com/keng147/agent-skills/tree/master/yandex-direct-waste-audit): поиск неэффективного расхода, проверка UTM и минус-слова в Директе
 - [avito-autoload-feed-audit](https://github.com/keng147/agent-skills/tree/master/avito-autoload-feed-audit): проверка XML/XLSX-фидов Авито Автозагрузки до публикации
 - [fz44-bid-margin-audit](https://github.com/keng147/agent-skills/tree/master/fz44-bid-margin-audit): расчёт рентабельности заявки и порога антидемпинга по 44-ФЗ
